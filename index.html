@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="sw" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rosa Furniture TZ</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    html, body {
+      height: 100%;
+    }
+    body {
+      margin: 0;
+      font-family: "Manrope", sans-serif;
+      background: #1a1a1a;
+      color: #ffffff;
+    }
+    .rose-shell {
+      min-height: 100%;
+      height: 100%;
+      width: 100%;
+      overflow: auto;
+      background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    }
+    .section-title {
+      font-family: "Cormorant Garamond", serif;
+      letter-spacing: 0.02em;
+    }
+    .hero-glow {
+      box-shadow: 0 30px 60px rgba(82, 55, 34, 0.18);
+    }
+    .wood-card {
+      background:
+        linear-gradient(145deg, rgba(255,255,255,0.12), rgba(45,45,45,0.4));
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+    }
+    .grain {
+      background-image:
+        linear-gradient(120deg, rgba(122, 84, 56, 0.05) 0%, rgba(122, 84, 56, 0.02) 24%, transparent 24%, transparent 47%, rgba(122, 84, 56, 0.03) 47%, rgba(122, 84, 56, 0.02) 62%, transparent 62%, transparent 100%);
+    }
+    .fade-up {
+      opacity: 0;
+      transform: translateY(18px);
+      animation: fadeUp 0.8s ease forwards;
+    }
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.2s; }
+    .delay-3 { animation-delay: 0.35s; }
+    .delay-4 { animation-delay: 0.5s; }
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .pattern-line {
+      background-image: linear-gradient(to right, rgba(111,78,55,0.18), transparent);
+    }
+    .showroom-dot::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: currentColor;
+      display: inline-block;
+      margin-right: 10px;
+      box-shadow: 0 0 0 5px rgba(193,154,107,0.18);
+    }
+    .focus-ring:focus-visible {
+      outline: 3px solid #c19a6b;
+      outline-offset: 2px;
+    }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <div class="rose-shell h-full w-full">
+   <header class="sticky top-0 z-30 border-b border-[#D4AF37]/30 bg-[#1a1a1a]/95 backdrop-blur-md">
+    <div class="mx-auto flex w-full max-w-7xl items-center justify-between px-5 py-4 md:px-8">
+     <a href="#home" class="focus-ring flex items-center gap-3 rounded-full px-2 py-1">
+      <div id="brandBadge" class="flex h-11 w-11 items-center justify-center rounded-full bg-[#DC143C] text-[#f8f4ec] shadow-lg">
+       <i data-lucide="sofa" class="h-5 w-5"></i>
+      </div>
+      <div>
+       <p id="brandName" class="text-lg font-extrabold tracking-wide text-[#ffffff]">Rosa Furniture TZ</p>
+       <p class="text-xs uppercase tracking-[0.3em] text-[#D4AF37]">Luxury Living</p>
+      </div></a>
+     <nav aria-label="Menu kuu" class="hidden md:block">
+      <ul class="flex items-center gap-7 text-sm font-semibold text-[#ffffff]/80">
+       <li><a class="focus-ring rounded-full px-3 py-2 hover:bg-[#D4AF37]/15" href="#home">Home</a></li>
+       <li><a class="focus-ring rounded-full px-3 py-2 hover:bg-[#D4AF37]/15" href="#products">Bidhaa</a></li>
+       <li><a class="focus-ring rounded-full px-3 py-2 hover:bg-[#D4AF37]/15" href="#about">Kuhusu Sisi</a></li>
+       <li><a class="focus-ring rounded-full px-3 py-2 hover:bg-[#D4AF37]/15" href="#locations">Maeneo</a></li>
+       <li><a class="focus-ring rounded-full px-3 py-2 hover:bg-[#D4AF37]/15" href="#contact">Wasiliana</a></li>
+      </ul>
+     </nav><button id="menuToggle" class="focus-ring rounded-full border border-[#D4AF37]/30 bg-[#2d2d2d] p-3 text-[#ffffff] md:hidden" aria-label="Fungua menu" aria-expanded="false"> <i data-lucide="menu" class="h-5 w-5"></i> </button>
+    </div>
+    <div id="mobileMenu" class="hidden border-t border-[#D4AF37]/20 bg-[#2d2d2d] px-5 py-4 md:hidden">
+     <nav aria-label="Menu ya simu">
+      <ul class="flex flex-col gap-2 text-sm font-semibold text-[#ffffff]/80">
+       <li><a class="focus-ring block rounded-xl px-3 py-3 hover:bg-[#D4AF37]/15" href="#home">Home</a></li>
+       <li><a class="focus-ring block rounded-xl px-3 py-3 hover:bg-[#D4AF37]/15" href="#products">Bidhaa</a></li>
+       <li><a class="focus-ring block rounded-xl px-3 py-3 hover:bg-[#D4AF37]/15" href="#about">Kuhusu Sisi</a></li>
+       <li><a class="focus-ring block rounded-xl px-3 py-3 hover:bg-[#D4AF37]/15" href="#locations">Maeneo</a></li>
+       <li><a class="focus-ring block rounded-xl px-3 py-3 hover:bg-[#D4AF37]/15" href="#contact">Wasiliana</a></li>
+      </ul>
+     </nav>
+    </div>
+   </header>
+   <main class="w-full">
+    <section id="home" class="mx-auto grid w-full max-w-7xl grid-cols-1 gap-10 px-5 py-10 md:px-8 lg:grid-cols-[1.15fr_0.85fr] lg:py-16">
+     <div class="flex flex-col justify-center">
+      <div class="fade-up delay-1 mb-4 inline-flex w-fit items-center gap-2 rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/10 px-4 py-2 text-sm font-semibold text-[#D4AF37]">
+       <i data-lucide="sparkles" class="h-4 w-4"></i> Samani za kisasa zenye mguso wa kifahari
+      </div>
+      <h1 id="heroTitle" class="section-title fade-up delay-2 max-w-3xl text-5xl font-bold leading-none text-[#ffffff] md:text-7xl">Ubunifu wa Kisasa, Ubora wa Kitanzania</h1>
+      <p id="heroSubtitle" class="fade-up delay-3 mt-5 max-w-2xl text-base leading-8 text-[#ffffff]/70 md:text-lg">Rosa Furniture TZ huleta samani za nyumbani na ofisini zenye uimara, uzuri wa mbao, na huduma ya kubuni ukubwa maalum kulingana na nafasi yako.</p>
+      <div class="fade-up delay-4 mt-8 flex flex-wrap gap-4">
+       <a id="heroButton" href="#products" class="focus-ring inline-flex items-center gap-2 rounded-full bg-[#DC143C] px-6 py-3 font-bold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-[#c41030]"> Ona Bidhaa Zetu <i data-lucide="arrow-right" class="h-4 w-4"></i> </a> <a href="#contact" class="focus-ring inline-flex items-center gap-2 rounded-full border border-[#D4AF37]/50 bg-[#D4AF37]/10 px-6 py-3 font-bold text-[#D4AF37] transition hover:bg-[#D4AF37]/20"> Wasiliana Kwa Ukubwa Maalum </a>
+      </div>
+      <div class="mt-10 grid grid-cols-2 gap-4 md:max-w-xl md:grid-cols-4">
+       <div class="wood-card rounded-2xl border border-white/70 p-4 shadow-sm">
+        <p class="text-2xl font-extrabold text-[#D4AF37]">250+</p>
+        <p class="mt-1 text-sm text-[#ffffff]/60">Bidhaa zilizotengenezwa</p>
+       </div>
+       <div class="wood-card rounded-2xl border border-white/70 p-4 shadow-sm">
+        <p class="text-2xl font-extrabold text-[#D4AF37]">3</p>
+        <p class="mt-1 text-sm text-[#ffffff]/60">Matawi makuu</p>
+       </div>
+       <div class="wood-card rounded-2xl border border-white/70 p-4 shadow-sm">
+        <p class="text-2xl font-extrabold text-[#D4AF37]">100%</p>
+        <p class="mt-1 text-sm text-[#ffffff]/60">Ubunifu wa ndani</p>
+       </div>
+       <div class="wood-card rounded-2xl border border-white/70 p-4 shadow-sm">
+        <p class="text-2xl font-extrabold text-[#D4AF37]">24/7</p>
+        <p class="mt-1 text-sm text-[#ffffff]/60">Msaada wa mawasiliano</p>
+       </div>
+      </div>
+     </div>
+     <div class="hero-glow grain relative overflow-hidden rounded-[2rem] border border-white/60 bg-[#eadcc9] p-5">
+      <div class="absolute right-4 top-4 rounded-full bg-white/70 px-4 py-2 text-xs font-bold uppercase tracking-[0.25em] text-[#8c6b4d]">
+       Signature Collection
+      </div>
+      <div class="grid h-full grid-cols-2 gap-4">
+       <div class="flex min-h-[220px] flex-col justify-between rounded-[1.5rem] bg-[#6f4e37] p-5 text-[#f8f4ec]">
+        <div class="flex justify-between">
+         <span class="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">Sofa Set</span> <i data-lucide="armchair" class="h-5 w-5"></i>
+        </div>
+        <div>
+         <p class="section-title text-3xl font-bold">Sebule ya hadhi</p>
+         <p class="mt-2 text-sm text-[#f0e7de]">Mchanganyiko wa faraja, muundo na uimara.</p>
+        </div>
+       </div>
+       <div class="flex min-h-[220px] flex-col justify-between rounded-[1.5rem] bg-[#f7f1e7] p-5 text-[#4b382a]">
+        <div class="flex justify-between">
+         <span class="rounded-full bg-[#eadcc9] px-3 py-1 text-xs font-semibold">Dining</span> <i data-lucide="lamp-desk" class="h-5 w-5"></i>
+        </div>
+        <div>
+         <p class="section-title text-3xl font-bold">Meza za kifahari</p>
+         <p class="mt-2 text-sm text-[#6b5645]">Mwonekano wa kisasa kwa familia na wageni.</p>
+        </div>
+       </div>
+       <div class="col-span-2 rounded-[1.5rem] bg-white/70 p-5 shadow-inner">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+         <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.2em] text-[#8c6b4d]">Custom Orders</p>
+          <p class="section-title mt-1 text-4xl font-bold text-[#2f241c]">Tunatengeneza kwa nafasi yako</p>
+         </div>
+         <div class="grid grid-cols-2 gap-3">
+          <div class="rounded-2xl bg-[#f3e6d6] px-4 py-3">
+           <p class="text-xs uppercase text-[#8c6b4d]">Material</p>
+           <p class="font-bold text-[#5d402d]">Mbao &amp; metal</p>
+          </div>
+          <div class="rounded-2xl bg-[#f3e6d6] px-4 py-3">
+           <p class="text-xs uppercase text-[#8c6b4d]">Colors</p>
+           <p class="font-bold text-[#5d402d]">Brown, beige, cream</p>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="products" class="mx-auto w-full max-w-7xl px-5 py-8 md:px-8 md:py-14">
+     <div class="mb-8 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+      <div>
+       <p class="text-sm font-bold uppercase tracking-[0.25em] text-[#8c6b4d]">Bidhaa</p>
+       <h2 class="section-title text-4xl font-bold text-[#2f241c] md:text-5xl">Makundi na bidhaa maarufu</h2>
+      </div>
+      <p class="max-w-2xl text-sm leading-7 text-[#6a5544]">Chagua aina ya samani unayotaka. Kila bidhaa ina maelezo ya ukubwa, nyenzo, rangi na uwezekano wa kubadilisha kulingana na mahitaji yako.</p>
+     </div>
+     <div class="mb-8 flex flex-wrap gap-3" role="tablist" aria-label="Vichujio vya bidhaa">
+      <button class="filter-btn focus-ring rounded-full bg-[#6f4e37] px-5 py-3 text-sm font-bold text-[#f8f4ec]" data-filter="all">Zote</button> <button class="filter-btn focus-ring rounded-full border border-[#cbb59a] bg-[#f8f2e9] px-5 py-3 text-sm font-bold text-[#6a5544]" data-filter="sofa">Sofa</button> <button class="filter-btn focus-ring rounded-full border border-[#cbb59a] bg-[#f8f2e9] px-5 py-3 text-sm font-bold text-[#6a5544]" data-filter="meza">Meza</button> <button class="filter-btn focus-ring rounded-full border border-[#cbb59a] bg-[#f8f2e9] px-5 py-3 text-sm font-bold text-[#6a5544]" data-filter="viti">Viti</button> <button class="filter-btn focus-ring rounded-full border border-[#cbb59a] bg-[#f8f2e9] px-5 py-3 text-sm font-bold text-[#6a5544]" data-filter="kabati">Kabati</button> <button class="filter-btn focus-ring rounded-full border border-[#cbb59a] bg-[#f8f2e9] px-5 py-3 text-sm font-bold text-[#6a5544]" data-filter="vitanda">Vitanda</button> <button class="filter-btn focus-ring rounded-full border border-[#cbb59a] bg-[#f8f2e9] px-5 py-3 text-sm font-bold text-[#6a5544]" data-filter="ofisini">Ofisini</button>
+     </div>
+     <div id="productGrid" class="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
+      <article class="product-card overflow-hidden rounded-[1.75rem] border border-white/80 bg-white/70 shadow-lg shadow-[#b99a7530]" data-category="sofa">
+       <div class="h-56 bg-gradient-to-br from-[#7a583d] via-[#9a7655] to-[#c7a57d] p-5 text-[#f8f4ec]">
+        <div class="flex h-full flex-col justify-between rounded-[1.25rem] border border-white/15 p-4">
+         <div class="flex justify-between">
+          <span class="rounded-full bg-white/15 px-3 py-1 text-xs font-bold">Sofa</span> <i data-lucide="sofa" class="h-5 w-5"></i>
+         </div>
+         <div>
+          <h3 class="section-title text-4xl font-bold">Royal L-Shape</h3>
+          <p class="mt-2 text-sm text-[#f6eee6]">Faraja kwa familia na wageni.</p>
+         </div>
+        </div>
+       </div>
+       <div class="space-y-4 p-5">
+        <div class="flex items-start justify-between gap-4">
+         <div>
+          <p class="text-lg font-extrabold text-[#2f241c]">TZS 1,850,000</p>
+          <p class="text-sm text-[#6a5544]">Ukubwa: 3.1m x 2.2m</p>
+         </div><span class="rounded-full bg-[#f1e3d3] px-3 py-1 text-xs font-bold text-[#7a583d]">Customizable</span>
+        </div>
+        <p class="text-sm leading-7 text-[#6a5544]">Material: Mbao ngumu, sponge high density, kitambaa cha premium. Inapatikana kwa rangi tofauti.</p>
+        <div class="flex gap-3">
+         <button class="cart-btn focus-ring flex-1 rounded-full bg-[#6f4e37] px-4 py-3 font-bold text-[#f8f4ec] transition hover:bg-[#5d402d]">Ongeza Kwenye Cart</button> <button class="order-btn focus-ring rounded-full border border-[#cbb59a] px-4 py-3 font-bold text-[#6a5544] transition hover:bg-[#f4eadc]">Agiza Sasa</button>
+        </div>
+       </div>
+      </article>
+      <article class="product-card overflow-hidden rounded-[1.75rem] border border-white/80 bg-white/70 shadow-lg shadow-[#b99a7530]" data-category="meza">
+       <div class="h-56 bg-gradient-to-br from-[#eadcc9] via-[#d2b38c] to-[#9e7650] p-5 text-[#3f3025]">
+        <div class="flex h-full flex-col justify-between rounded-[1.25rem] border border-white/30 p-4">
+         <div class="flex justify-between">
+          <span class="rounded-full bg-white/35 px-3 py-1 text-xs font-bold">Meza</span> <i data-lucide="lamp-desk" class="h-5 w-5"></i>
+         </div>
+         <div>
+          <h3 class="section-title text-4xl font-bold">Dining Elegance</h3>
+          <p class="mt-2 text-sm text-[#544034]">Inafaa kwa familia ya watu 6 hadi 8.</p>
+         </div>
+        </div>
+       </div>
+       <div class="space-y-4 p-5">
+        <div class="flex items-start justify-between gap-4">
+         <div>
+          <p class="text-lg font-extrabold text-[#2f241c]">TZS 980,000</p>
+          <p class="text-sm text-[#6a5544]">Ukubwa: 2.0m x 1.0m</p>
+         </div><span class="rounded-full bg-[#f1e3d3] px-3 py-1 text-xs font-bold text-[#7a583d]">Oak Finish</span>
+        </div>
+        <p class="text-sm leading-7 text-[#6a5544]">Material: Mbao imara yenye polish ya kudumu. Muundo wa kisasa unaovutia dining room yako.</p>
+        <div class="flex gap-3">
+         <button class="cart-btn focus-ring flex-1 rounded-full bg-[#6f4e37] px-4 py-3 font-bold text-[#f8f4ec] transition hover:bg-[#5d402d]">Ongeza Kwenye Cart</button> <button class="order-btn focus-ring rounded-full border border-[#cbb59a] px-4 py-3 font-bold text-[#6a5544] transition hover:bg-[#f4eadc]">Agiza Sasa</button>
+        </div>
+       </div>
+      </article>
+      <article class="product-card overflow-hidden rounded-[1.75rem] border border-white/80 bg-white/70 shadow-lg shadow-[#b99a7530]" data-category="kabati">
+       <div class="h-56 bg-gradient-to-br from-[#604733] via-[#866149] to-[#d8c2a5] p-5 text-[#f8f4ec]">
+        <div class="flex h-full flex-col justify-between rounded-[1.25rem] border border-white/15 p-4">
+         <div class="flex justify-between">
+          <span class="rounded-full bg-white/15 px-3 py-1 text-xs font-bold">Kabati</span> <i data-lucide="archive" class="h-5 w-5"></i>
+         </div>
+         <div>
+          <h3 class="section-title text-4xl font-bold">Wardrobe Prime</h3>
+          <p class="mt-2 text-sm text-[#f3ebe3]">Mpangilio mzuri wa nguo na vifaa.</p>
+         </div>
+        </div>
+       </div>
+       <div class="space-y-4 p-5">
+        <div class="flex items-start justify-between gap-4">
+         <div>
+          <p class="text-lg font-extrabold text-[#2f241c]">TZS 1,250,000</p>
+          <p class="text-sm text-[#6a5544]">Ukubwa: 2.4m x 2.0m</p>
+         </div><span class="rounded-full bg-[#f1e3d3] px-3 py-1 text-xs font-bold text-[#7a583d]">Sliding Doors</span>
+        </div>
+        <p class="text-sm leading-7 text-[#6a5544]">Material: MDF ya ubora + finish ya mbao. Ndani kuna shelves, hangers na drawers za ziada.</p>
+        <div class="flex gap-3">
+         <button class="cart-btn focus-ring flex-1 rounded-full bg-[#6f4e37] px-4 py-3 font-bold text-[#f8f4ec] transition hover:bg-[#5d402d]">Ongeza Kwenye Cart</button> <button class="order-btn focus-ring rounded-full border border-[#cbb59a] px-4 py-3 font-bold text-[#6a5544] transition hover:bg-[#f4eadc]">Agiza Sasa</button>
+        </div>
+       </div>
+      </article>
+      <article class="product-card overflow-hidden rounded-[1.75rem] border border-white/80 bg-white/70 shadow-lg shadow-[#b99a7530]" data-category="viti">
+       <div class="h-56 bg-gradient-to-br from-[#f0e2d0] via-[#d8ba93] to-[#886143] p-5 text-[#3a2c21]">
+        <div class="flex h-full flex-col justify-between rounded-[1.25rem] border border-white/25 p-4">
+         <div class="flex justify-between">
+          <span class="rounded-full bg-white/35 px-3 py-1 text-xs font-bold">Viti</span> <i data-lucide="armchair" class="h-5 w-5"></i>
+         </div>
+         <div>
+          <h3 class="section-title text-4xl font-bold">Accent Chair</h3>
+          <p class="mt-2 text-sm text-[#5f4737]">Kiti cha mapambo na faraja.</p>
+         </div>
+        </div>
+       </div>
+       <div class="space-y-4 p-5">
+        <div class="flex items-start justify-between gap-4">
+         <div>
+          <p class="text-lg font-extrabold text-[#2f241c]">TZS 420,000</p>
+          <p class="text-sm text-[#6a5544]">Ukubwa: Standard lounge</p>
+         </div><span class="rounded-full bg-[#f1e3d3] px-3 py-1 text-xs font-bold text-[#7a583d]">Premium Fabric</span>
+        </div>
+        <p class="text-sm leading-7 text-[#6a5544]">Inafaa kwa sebule, chumba cha kulala au sehemu ya mapokezi. Rangi hutolewa kwa ombi.</p>
+        <div class="flex gap-3">
+         <button class="cart-btn focus-ring flex-1 rounded-full bg-[#6f4e37] px-4 py-3 font-bold text-[#f8f4ec] transition hover:bg-[#5d402d]">Ongeza Kwenye Cart</button> <button class="order-btn focus-ring rounded-full border border-[#cbb59a] px-4 py-3 font-bold text-[#6a5544] transition hover:bg-[#f4eadc]">Agiza Sasa</button>
+        </div>
+       </div>
+      </article>
+      <article class="product-card overflow-hidden rounded-[1.75rem] border border-white/80 bg-white/70 shadow-lg shadow-[#b99a7530]" data-category="vitanda">
+       <div class="h-56 bg-gradient-to-br from-[#6e5441] via-[#9d7b5d] to-[#ead9c5] p-5 text-[#f8f4ec]">
+        <div class="flex h-full flex-col justify-between rounded-[1.25rem] border border-white/15 p-4">
+         <div class="flex justify-between">
+          <span class="rounded-full bg-white/15 px-3 py-1 text-xs font-bold">Vitanda</span> <i data-lucide="bed-double" class="h-5 w-5"></i>
+         </div>
+         <div>
+          <h3 class="section-title text-4xl font-bold">Queen Comfort</h3>
+          <p class="mt-2 text-sm text-[#f3ebe3]">Kitanda chenye hadhi na uimara.</p>
+         </div>
+        </div>
+       </div>
+       <div class="space-y-4 p-5">
+        <div class="flex items-start justify-between gap-4">
+         <div>
+          <p class="text-lg font-extrabold text-[#2f241c]">TZS 1,100,000</p>
+          <p class="text-sm text-[#6a5544]">Ukubwa: Queen / King options</p>
+         </div><span class="rounded-full bg-[#f1e3d3] px-3 py-1 text-xs font-bold text-[#7a583d]">Headboard Luxury</span>
+        </div>
+        <p class="text-sm leading-7 text-[#6a5544]">Material: hardwood, upholstered headboard, storage option available kwa oda maalum.</p>
+        <div class="flex gap-3">
+         <button class="cart-btn focus-ring flex-1 rounded-full bg-[#6f4e37] px-4 py-3 font-bold text-[#f8f4ec] transition hover:bg-[#5d402d]">Ongeza Kwenye Cart</button> <button class="order-btn focus-ring rounded-full border border-[#cbb59a] px-4 py-3 font-bold text-[#6a5544] transition hover:bg-[#f4eadc]">Agiza Sasa</button>
+        </div>
+       </div>
+      </article>
+      <article class="product-card overflow-hidden rounded-[1.75rem] border border-white/80 bg-white/70 shadow-lg shadow-[#b99a7530]" data-category="ofisini">
+       <div class="h-56 bg-gradient-to-br from-[#3f2f25] via-[#75533a] to-[#cfb08a] p-5 text-[#f8f4ec]">
+        <div class="flex h-full flex-col justify-between rounded-[1.25rem] border border-white/15 p-4">
+         <div class="flex justify-between">
+          <span class="rounded-full bg-white/15 px-3 py-1 text-xs font-bold">Ofisini</span> <i data-lucide="briefcase-business" class="h-5 w-5"></i>
+         </div>
+         <div>
+          <h3 class="section-title text-4xl font-bold">Executive Desk</h3>
+          <p class="mt-2 text-sm text-[#f3ebe3]">Muonekano wa kitaalamu kwa ofisi.</p>
+         </div>
+        </div>
+       </div>
+       <div class="space-y-4 p-5">
+        <div class="flex items-start justify-between gap-4">
+         <div>
+          <p class="text-lg font-extrabold text-[#2f241c]">TZS 890,000</p>
+          <p class="text-sm text-[#6a5544]">Ukubwa: 1.8m x 0.8m</p>
+         </div><span class="rounded-full bg-[#f1e3d3] px-3 py-1 text-xs font-bold text-[#7a583d]">Office Series</span>
+        </div>
+        <p class="text-sm leading-7 text-[#6a5544]">Inakuja na drawers, cable management, na finishing safi kwa matumizi ya kila siku ya ofisi.</p>
+        <div class="flex gap-3">
+         <button class="cart-btn focus-ring flex-1 rounded-full bg-[#6f4e37] px-4 py-3 font-bold text-[#f8f4ec] transition hover:bg-[#5d402d]">Ongeza Kwenye Cart</button> <button class="order-btn focus-ring rounded-full border border-[#cbb59a] px-4 py-3 font-bold text-[#6a5544] transition hover:bg-[#f4eadc]">Agiza Sasa</button>
+        </div>
+       </div>
+      </article>
+     </div>
+     <div id="productNotice" class="mt-6 hidden rounded-2xl border border-[#d4bea2] bg-[#fff8ef] px-5 py-4 text-sm font-medium text-[#7a583d]">
+      Hakuna bidhaa kwenye kundi hili kwa sasa.
+     </div>
+    </section>
+    <section class="mx-auto w-full max-w-7xl px-5 py-8 md:px-8 md:py-14">
+     <div class="grid grid-cols-1 gap-6 lg:grid-cols-[0.95fr_1.05fr]">
+      <div class="rounded-[2rem] bg-[#6f4e37] p-8 text-[#f8f4ec] shadow-2xl shadow-[#8a674930]">
+       <p class="text-sm font-bold uppercase tracking-[0.25em] text-[#eadcc9]">Ushuhuda</p>
+       <h2 class="section-title mt-2 text-4xl font-bold md:text-5xl">Wateja wetu wanasemaje</h2>
+       <div class="mt-8 space-y-5">
+        <div class="rounded-3xl border border-white/10 bg-white/10 p-5">
+         <p class="text-sm leading-7">“Tulipata sofa ya kiwango cha juu sana. Ubora wake unaonekana na wageni wote wanaoingia nyumbani.”</p>
+         <p class="mt-3 font-bold">— Neema, Dar es Salaam</p>
+        </div>
+        <div class="rounded-3xl border border-white/10 bg-white/10 p-5">
+         <p class="text-sm leading-7">“Rosa Furniture walitengeneza wardrobe kwa size tuliyohitaji. Ilikaa vizuri sana kwenye chumba chetu.”</p>
+         <p class="mt-3 font-bold">— Patrick, Dodoma</p>
+        </div>
+       </div>
+      </div>
+      <div id="about" class="rounded-[2rem] border border-white/70 bg-white/60 p-8 shadow-xl shadow-[#b99a7530]">
+       <p class="text-sm font-bold uppercase tracking-[0.25em] text-[#8c6b4d]">Kuhusu Sisi</p>
+       <h2 id="aboutTitle" class="section-title mt-2 text-4xl font-bold text-[#2f241c] md:text-5xl">Kuhusu Rosa Furniture TZ</h2>
+       <div class="mt-5 h-px w-32 pattern-line"></div>
+       <p id="aboutText" class="mt-5 text-base leading-8 text-[#6a5544]">Rosa Furniture TZ ni chapa inayojivunia kutengeneza samani za ubora wa juu kwa nyumba, ofisi na biashara. Tunaunganisha ubunifu wa kisasa, ustadi wa mafundi wetu, na matumizi ya nyenzo bora ili kutoa bidhaa zinazodumu na kuvutia.</p>
+       <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-3">
+        <div class="rounded-2xl bg-[#f5ebde] p-5">
+         <p class="font-bold text-[#6f4e37]">Maono</p>
+         <p class="mt-2 text-sm leading-7 text-[#6a5544]">Kuwa chaguo la kwanza la samani bora Tanzania.</p>
+        </div>
+        <div class="rounded-2xl bg-[#f5ebde] p-5">
+         <p class="font-bold text-[#6f4e37]">Dhamira</p>
+         <p class="mt-2 text-sm leading-7 text-[#6a5544]">Kutoa samani zenye ubora, uzuri na thamani kwa kila mteja.</p>
+        </div>
+        <div class="rounded-2xl bg-[#f5ebde] p-5">
+         <p class="font-bold text-[#6f4e37]">Thamani</p>
+         <p class="mt-2 text-sm leading-7 text-[#6a5544]">Ubunifu, uaminifu, huduma bora na kujivunia bidhaa za ndani.</p>
+        </div>
+       </div>
+       <div class="mt-8 rounded-3xl border border-[#e4d1b9] bg-[#fcf8f3] p-6">
+        <p class="section-title text-3xl font-bold text-[#2f241c]">“Ubunifu wa ndani, hadhi ya kimataifa.”</p>
+        <p class="mt-3 text-sm leading-7 text-[#6a5544]">Tunatengeneza samani zinazokufanya ujisikie nyumbani, huku zikionesha hadhi ya chapa yako au familia yako.</p>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="locations" class="mx-auto w-full max-w-7xl px-5 py-8 md:px-8 md:py-14">
+     <div class="mb-8">
+      <p class="text-sm font-bold uppercase tracking-[0.25em] text-[#8c6b4d]">Showroom</p>
+      <h2 class="section-title text-4xl font-bold text-[#2f241c] md:text-5xl">Maeneo yetu</h2>
+     </div>
+     <div class="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_0.9fr]">
+      <div class="rounded-[2rem] overflow-hidden border border-white/80 bg-white/60 p-4 shadow-xl shadow-[#b99a7530]">
+       <div class="relative h-[380px] rounded-[1.5rem] bg-gradient-to-br from-[#f4e7d6] via-[#e7d2b7] to-[#a67b56] p-6">
+        <div class="absolute inset-0 opacity-30" style="background-image:
+                linear-gradient(rgba(111,78,55,0.25) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(111,78,55,0.25) 1px, transparent 1px);
+                background-size: 44px 44px;"></div>
+        <div class="relative h-full w-full rounded-[1.25rem] border border-white/30 p-4">
+         <div class="absolute left-[18%] top-[38%] rounded-full bg-[#6f4e37] px-3 py-2 text-xs font-bold text-[#f8f4ec] shadow-lg">
+          Dar es Salaam
+         </div>
+         <div class="absolute left-[52%] top-[28%] rounded-full bg-[#7f5d42] px-3 py-2 text-xs font-bold text-[#f8f4ec] shadow-lg">
+          Arusha
+         </div>
+         <div class="absolute left-[38%] top-[55%] rounded-full bg-[#8d6b4d] px-3 py-2 text-xs font-bold text-[#f8f4ec] shadow-lg">
+          Dodoma
+         </div>
+         <div class="absolute bottom-4 right-4 rounded-2xl bg-white/75 px-4 py-3 text-sm font-semibold text-[#5e4936]">
+          Ramani ya matawi kwa muonekano wa mfano
+         </div>
+        </div>
+       </div>
+      </div>
+      <div class="space-y-4">
+       <div class="rounded-[1.75rem] border border-white/80 bg-white/60 p-6 shadow-lg">
+        <p class="showroom-dot font-bold text-[#6f4e37]">Ofisi Kuu – Dar es Salaam</p>
+        <p class="mt-3 text-sm leading-7 text-[#6a5544]"><strong>Mahali:</strong> Ubungo External, DSM<br><strong>Simu:</strong> +255 615 448 844 | +255 615 474 590 | +255 754 074 590<br>
+          Email: info@rosafurniture.co.tz<br>
+          Muda: Jumatatu–Jumamosi, 8:00–18:00</p><a class="focus-ring mt-4 inline-flex rounded-full bg-[#6f4e37] px-4 py-2 text-sm font-bold text-[#f8f4ec] hover:bg-[#5d402d]" href="https://maps.google.com" target="_blank" rel="noopener noreferrer">Fungua Ramani</a>
+       </div>
+       <div class="rounded-[1.75rem] border border-white/80 bg-white/60 p-6 shadow-lg">
+        <p class="showroom-dot font-bold text-[#6f4e37]">Matawi – Mbezi, DSM</p>
+        <p class="mt-3 text-sm leading-7 text-[#6a5544]"><strong>Mahali:</strong> Mbezi, Dar es Salaam<br><strong>Simu:</strong> +255 615 448 844<br>
+          Email: mbezi@rosafurniture.co.tz<br>
+          Muda: Jumatatu–Jumamosi, 8:30–17:30</p><a class="focus-ring mt-4 inline-flex rounded-full bg-[#6f4e37] px-4 py-2 text-sm font-bold text-[#f8f4ec] hover:bg-[#5d402d]" href="https://maps.google.com" target="_blank" rel="noopener noreferrer">Fungua Ramani</a>
+       </div>
+       <div class="rounded-[1.75rem] border border-white/80 bg-white/60 p-6 shadow-lg">
+        <p class="showroom-dot font-bold text-[#6f4e37]">Matawi – Gongo la Mboto &amp; Tanga</p>
+        <p class="mt-3 text-sm leading-7 text-[#6a5544]"><strong>Mahali:</strong> Gongo la Mboto, DSM na Tanga<br><strong>Simu:</strong> +255 754 074 590<br>
+          Email: tanga@rosafurniture.co.tz<br>
+          Muda: Jumatatu–Ijumaa, 9:00–17:00</p><a class="focus-ring mt-4 inline-flex rounded-full bg-[#6f4e37] px-4 py-2 text-sm font-bold text-[#f8f4ec] hover:bg-[#5d402d]" href="https://maps.google.com" target="_blank" rel="noopener noreferrer">Fungua Ramani</a>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section class="mx-auto w-full max-w-7xl px-5 py-8 md:px-8 md:py-14">
+     <div class="rounded-[2rem] border border-white/80 bg-white/60 p-8 shadow-xl shadow-[#b99a7530]">
+      <div class="mb-8 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+       <div>
+        <p class="text-sm font-bold uppercase tracking-[0.25em] text-[#8c6b4d]">Blog / Habari</p>
+        <h2 class="section-title text-4xl font-bold text-[#2f241c] md:text-5xl">Makala muhimu kwa wateja wako</h2>
+       </div>
+       <p class="max-w-xl text-sm leading-7 text-[#6a5544]">Sehemu hii inaweza kusaidia watu wajifunze kuhusu utunzaji wa samani na kuona mitindo mipya ya mapambo.</p>
+      </div>
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+       <article class="rounded-[1.5rem] bg-[#f8f1e8] p-6">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#8c6b4d]">Utunzaji</p>
+        <h3 class="mt-3 text-xl font-extrabold text-[#2f241c]">Namna ya kutunza samani za mbao na ngozi</h3>
+        <p class="mt-3 text-sm leading-7 text-[#6a5544]">Vidokezo vya kusafisha, kulinda rangi na kuongeza maisha ya bidhaa zako.</p>
+       </article>
+       <article class="rounded-[1.5rem] bg-[#f8f1e8] p-6">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#8c6b4d]">Mitindo</p>
+        <h3 class="mt-3 text-xl font-extrabold text-[#2f241c]">Mitindo ya kisasa ya sebule 2024</h3>
+        <p class="mt-3 text-sm leading-7 text-[#6a5544]">Jinsi ya kuchagua sofa, table na rangi zinazolingana kwa mwonekano wa kisasa.</p>
+       </article>
+       <article class="rounded-[1.5rem] bg-[#f8f1e8] p-6">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#8c6b4d]">Nyumba ndogo</p>
+        <h3 class="mt-3 text-xl font-extrabold text-[#2f241c]">Samani ndogo lakini za kifahari</h3>
+        <p class="mt-3 text-sm leading-7 text-[#6a5544]">Mapendekezo ya kuokoa nafasi bila kupoteza uzuri wa ndani ya nyumba.</p>
+       </article>
+      </div>
+     </div>
+    </section>
+    <section id="contact" class="mx-auto w-full max-w-7xl px-5 py-8 md:px-8 md:py-14">
+     <div class="grid grid-cols-1 gap-6 lg:grid-cols-[0.95fr_1.05fr]">
+      <div class="rounded-[2rem] bg-[#2f241c] p-8 text-[#f8f4ec] shadow-2xl">
+       <p class="text-sm font-bold uppercase tracking-[0.25em] text-[#c9aa83]">Wasiliana Nasi</p>
+       <h2 id="contactTitle" class="section-title mt-2 text-4xl font-bold md:text-5xl">Wasiliana Nasi</h2>
+       <p class="mt-5 text-sm leading-8 text-[#e9ddd1]">Tuma ombi lako, uliza bei, au andika aina ya samani unayotaka itengenezwe kwa ukubwa maalum. Tutakujibu haraka iwezekanavyo.</p>
+       <div class="mt-8 space-y-4 text-sm">
+        <a class="focus-ring flex items-center gap-3 rounded-2xl bg-white/10 px-4 py-4 hover:bg-white/15" href="tel:+255700123456"> <i data-lucide="phone" class="h-5 w-5"></i> +255 700 123 456 </a> <a class="focus-ring flex items-center gap-3 rounded-2xl bg-white/10 px-4 py-4 hover:bg-white/15" href="mailto:info@rosafurniture.co.tz"> <i data-lucide="mail" class="h-5 w-5"></i> info@rosafurniture.co.tz </a> <a class="focus-ring flex items-center gap-3 rounded-2xl bg-white/10 px-4 py-4 hover:bg-white/15" href="https://wa.me/255615854464" target="_blank" rel="noopener noreferrer"> <i data-lucide="message-circle" class="h-5 w-5"></i> WhatsApp Business </a>
+       </div>
+       <div class="mt-8">
+        <p class="text-sm font-bold uppercase tracking-[0.2em] text-[#c9aa83]">Mitandao ya kijamii</p>
+        <div class="mt-4 flex flex-wrap gap-3">
+         <a class="focus-ring inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-3 text-sm font-bold hover:bg-white/10" href="https://instagram.com" target="_blank" rel="noopener noreferrer"><i data-lucide="instagram" class="h-4 w-4"></i> Instagram</a> <a class="focus-ring inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-3 text-sm font-bold hover:bg-white/10" href="https://facebook.com" target="_blank" rel="noopener noreferrer"><i data-lucide="facebook" class="h-4 w-4"></i> Facebook</a> <a class="focus-ring inline-flex items-center gap-2 rounded-full border border-white/15 px-4 py-3 text-sm font-bold hover:bg-white/10" href="https://tiktok.com" target="_blank" rel="noopener noreferrer"><i data-lucide="music-2" class="h-4 w-4"></i> TikTok</a>
+        </div>
+       </div>
+      </div>
+      <div class="rounded-[2rem] border border-white/80 bg-white/70 p-8 shadow-xl shadow-[#b99a7530]">
+       <form id="contactForm" class="space-y-5">
+        <div>
+         <label for="name" class="mb-2 block text-sm font-bold text-[#5e4936]">Jina</label> <input id="name" name="name" type="text" class="focus-ring w-full rounded-2xl border border-[#d8c6af] bg-[#fffaf4] px-4 py-4 text-[#2f241c] placeholder:text-[#a1876e]" placeholder="Weka jina lako" required>
+        </div>
+        <div>
+         <label for="phone" class="mb-2 block text-sm font-bold text-[#5e4936]">Namba ya Simu</label> <input id="phone" name="phone" type="tel" class="focus-ring w-full rounded-2xl border border-[#d8c6af] bg-[#fffaf4] px-4 py-4 text-[#2f241c] placeholder:text-[#a1876e]" placeholder="Mfano: 07xx xxx xxx" required>
+        </div>
+        <div>
+         <label for="message" class="mb-2 block text-sm font-bold text-[#5e4936]">Ujumbe</label> <textarea id="message" name="message" rows="5" class="focus-ring w-full rounded-2xl border border-[#d8c6af] bg-[#fffaf4] px-4 py-4 text-[#2f241c] placeholder:text-[#a1876e]" placeholder="Andika unachohitaji..." required></textarea>
+        </div>
+        <div class="flex flex-wrap gap-3">
+         <button type="submit" class="focus-ring rounded-full bg-[#6f4e37] px-6 py-3 font-bold text-[#f8f4ec] transition hover:bg-[#5d402d]"> Tuma Ujumbe </button> <a href="https://wa.me/255700123456" target="_blank" rel="noopener noreferrer" class="focus-ring rounded-full border border-[#cbb59a] px-6 py-3 font-bold text-[#6a5544] transition hover:bg-[#f4eadc]"> Tuma kwa WhatsApp </a>
+        </div>
+        <div id="formMessage" class="hidden rounded-2xl border px-4 py-3 text-sm font-medium"></div>
+       </form>
+      </div>
+     </div>
+    </section>
+   </main>
+   <footer class="mt-8 border-t border-[#d8c6af] bg-[#f7efe4]">
+    <div class="mx-auto grid w-full max-w-7xl grid-cols-1 gap-8 px-5 py-10 md:px-8 lg:grid-cols-[1fr_auto]">
+     <div>
+      <p class="section-title text-3xl font-bold text-[#2f241c]">Rosa Furniture TZ</p>
+      <p class="mt-3 max-w-xl text-sm leading-7 text-[#6a5544]">Samani bora kwa sebule, dining, chumba cha kulala na ofisini — zikitengenezwa kwa ubunifu wa ndani na kiwango cha hali ya juu.</p>
+     </div>
+     <div class="grid grid-cols-2 gap-8 text-sm text-[#5e4936]">
+      <div>
+       <p class="font-bold">Viungo vya haraka</p>
+       <ul class="mt-3 space-y-2">
+        <li><a class="focus-ring rounded px-1 py-1 hover:text-[#6f4e37]" href="#home">Home</a></li>
+        <li><a class="focus-ring rounded px-1 py-1 hover:text-[#6f4e37]" href="#products">Bidhaa</a></li>
+        <li><a class="focus-ring rounded px-1 py-1 hover:text-[#6f4e37]" href="#about">Kuhusu</a></li>
+        <li><a class="focus-ring rounded px-1 py-1 hover:text-[#6f4e37]" href="#contact">Wasiliana</a></li>
+       </ul>
+      </div>
+      <div>
+       <p class="font-bold">Mitandao</p>
+       <ul class="mt-3 space-y-2">
+        <li><a class="focus-ring rounded px-1 py-1 hover:text-[#6f4e37]" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a class="focus-ring rounded px-1 py-1 hover:text-[#6f4e37]" href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a class="focus-ring rounded px-1 py-1 hover:text-[#6f4e37]" href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+       </ul>
+      </div>
+     </div>
+    </div>
+    <div class="border-t border-[#deccb4] px-5 py-4 text-center text-sm text-[#7a654f] md:px-8">
+     <span id="footerText">© 2024 Rosa Furniture TZ – Haki Zote Zimehifadhiwa</span>
+    </div>
+   </footer>
+   <div id="cartToast" class="pointer-events-none fixed bottom-5 right-5 z-50 translate-y-4 rounded-2xl bg-[#2f241c] px-5 py-4 text-sm font-semibold text-[#f8f4ec] opacity-0 shadow-2xl transition duration-300">
+    Bidhaa imeongezwa kwenye cart.
+   </div>
+  </div>
+  <script>
+    const defaultConfig = {
+      background_color: "#f6f0e6",
+      surface_color: "#DC143C",
+      text_color: "#1a1a1a",
+      primary_action_color: "#DC143C",
+      secondary_action_color: "#D4AF37",
+      font_family: "Cormorant Garamond",
+      font_size: 16,
+      brand_name: "Rosa Furniture TZ",
+      hero_title: "Ubunifu wa Kisasa, Ubora wa Kitanzania",
+      hero_subtitle: "Rosa Furniture TZ huleta samani za nyumbani na ofisini zenye uimara, uzuri wa mbao, na huduma ya kubuni ukubwa maalum kulingana na nafasi yako.",
+      button_label: "Ona Bidhaa Zetu",
+      about_title: "Kuhusu Rosa Furniture TZ",
+      about_text: "Rosa Furniture TZ ni chapa inayojivunia kutengeneza samani za ubora wa juu kwa nyumba, ofisi na biashara. Tunaunganisha ubunifu wa kisasa, ustadi wa mafundi wetu, na matumizi ya nyenzo bora ili kutoa bidhaa zinazodumu na kuvutia.",
+      contact_title: "Wasiliana Nasi",
+      footer_text: "© 2024 Rosa Furniture TZ – Haki Zote Zimehifadhiwa",
+      whatsapp_number: "0615854464"
+    };
+
+    const refs = {};
+
+    function applyConfig(config) {
+      const current = { ...defaultConfig, ...config };
+      document.body.style.backgroundColor = current.background_color;
+      document.querySelector('.rose-shell').style.background = `
+        radial-gradient(circle at top right, rgba(111, 78, 55, 0.18), transparent 28%),
+        radial-gradient(circle at bottom left, rgba(193, 154, 107, 0.15), transparent 24%),
+        linear-gradient(180deg, ${current.background_color} 0%, #efe4d4 100%)
+      `;
+
+      refs.brandName.textContent = current.brand_name;
+      refs.heroTitle.textContent = current.hero_title;
+      refs.heroSubtitle.textContent = current.hero_subtitle;
+      refs.heroButton.firstChild.textContent = current.button_label + " ";
+      refs.aboutTitle.textContent = current.about_title;
+      refs.aboutText.textContent = current.about_text;
+      refs.contactTitle.textContent = current.contact_title;
+      refs.footerText.textContent = current.footer_text;
+
+      const fontStack = `${current.font_family}, "Times New Roman", serif`;
+      const bodyFontStack = `"Manrope", ${current.font_family}, sans-serif`;
+      document.querySelectorAll('.section-title').forEach(el => el.style.fontFamily = fontStack);
+      document.querySelectorAll('p, a, button, label, input, textarea, span, li').forEach(el => {
+        el.style.fontFamily = bodyFontStack;
+      });
+      refs.brandName.style.fontFamily = bodyFontStack;
+      refs.heroSubtitle.style.fontFamily = bodyFontStack;
+      refs.aboutText.style.fontFamily = bodyFontStack;
+      refs.contactTitle.style.fontFamily = fontStack;
+
+      const base = Number(current.font_size) || 16;
+      refs.brandName.style.fontSize = `${base * 1.1}px`;
+      refs.heroTitle.style.fontSize = `${base * 3.1}px`;
+      refs.heroSubtitle.style.fontSize = `${base * 1.02}px`;
+      refs.aboutTitle.style.fontSize = `${base * 2.4}px`;
+      refs.contactTitle.style.fontSize = `${base * 2.4}px`;
+      refs.footerText.style.fontSize = `${base * 0.85}px`;
+
+      document.querySelectorAll('h3, h2, h1, .section-title').forEach(el => {
+        el.style.color = current.text_color;
+      });
+      document.querySelectorAll('p, li, label').forEach(el => {
+        if (!el.closest('#contact')) el.style.color = current.text_color;
+      });
+
+      refs.brandBadge.style.backgroundColor = current.surface_color;
+      refs.brandBadge.style.color = current.background_color;
+
+      document.querySelectorAll('.cart-btn, #heroButton, #brandBadge + div + *').forEach(() => {});
+      document.querySelectorAll('.cart-btn').forEach(btn => {
+        btn.style.backgroundColor = current.primary_action_color;
+        btn.style.color = current.background_color;
+      });
+      refs.heroButton.style.backgroundColor = current.primary_action_color;
+      refs.heroButton.style.color = current.background_color;
+
+      document.querySelectorAll('.order-btn').forEach(btn => {
+        btn.style.borderColor = current.secondary_action_color;
+        btn.style.color = current.text_color;
+      });
+
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.active === "true") {
+          btn.style.backgroundColor = current.primary_action_color;
+          btn.style.color = current.background_color;
+          btn.style.borderColor = current.primary_action_color;
+        } else {
+          btn.style.backgroundColor = "#f8f2e9";
+          btn.style.color = current.text_color;
+          btn.style.borderColor = current.secondary_action_color;
+        }
+      });
+
+      document.querySelectorAll('a[href="#contact"], a[href="#products"]').forEach(link => {
+        if (link !== refs.heroButton && !link.closest('nav')) {
+          link.style.borderColor = current.secondary_action_color;
+        }
+      });
+    }
+
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange: async (config) => {
+          applyConfig(config);
+        },
+        mapToCapabilities: (config) => ({
+          recolorables: [
+            {
+              get: () => config.background_color || defaultConfig.background_color,
+              set: (value) => window.elementSdk.setConfig({ background_color: value })
+            },
+            {
+              get: () => config.surface_color || defaultConfig.surface_color,
+              set: (value) => window.elementSdk.setConfig({ surface_color: value })
+            },
+            {
+              get: () => config.text_color || defaultConfig.text_color,
+              set: (value) => window.elementSdk.setConfig({ text_color: value })
+            },
+            {
+              get: () => config.primary_action_color || defaultConfig.primary_action_color,
+              set: (value) => window.elementSdk.setConfig({ primary_action_color: value })
+            },
+            {
+              get: () => config.secondary_action_color || defaultConfig.secondary_action_color,
+              set: (value) => window.elementSdk.setConfig({ secondary_action_color: value })
+            }
+          ],
+          borderables: [],
+          fontEditable: {
+            get: () => config.font_family || defaultConfig.font_family,
+            set: (value) => window.elementSdk.setConfig({ font_family: value })
+          },
+          fontSizeable: {
+            get: () => config.font_size || defaultConfig.font_size,
+            set: (value) => window.elementSdk.setConfig({ font_size: value })
+          }
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ["brand_name", config.brand_name || defaultConfig.brand_name],
+          ["hero_title", config.hero_title || defaultConfig.hero_title],
+          ["hero_subtitle", config.hero_subtitle || defaultConfig.hero_subtitle],
+          ["button_label", config.button_label || defaultConfig.button_label],
+          ["about_title", config.about_title || defaultConfig.about_title],
+          ["about_text", config.about_text || defaultConfig.about_text],
+          ["contact_title", config.contact_title || defaultConfig.contact_title],
+          ["footer_text", config.footer_text || defaultConfig.footer_text],
+          ["whatsapp_number", config.whatsapp_number || defaultConfig.whatsapp_number]
+        ])
+      });
+    }
+
+    refs.brandName = document.getElementById('brandName');
+    refs.brandBadge = document.getElementById('brandBadge');
+    refs.heroTitle = document.getElementById('heroTitle');
+    refs.heroSubtitle = document.getElementById('heroSubtitle');
+    refs.heroButton = document.getElementById('heroButton');
+    refs.aboutTitle = document.getElementById('aboutTitle');
+    refs.aboutText = document.getElementById('aboutText');
+    refs.contactTitle = document.getElementById('contactTitle');
+    refs.footerText = document.getElementById('footerText');
+
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuToggle.setAttribute('aria-expanded', String(!isOpen));
+    });
+
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const productCards = document.querySelectorAll('.product-card');
+    const productNotice = document.getElementById('productNotice');
+
+    function setFilter(filter) {
+      let visible = 0;
+      filterButtons.forEach(btn => {
+        const active = btn.dataset.filter === filter;
+        btn.dataset.active = active ? "true" : "false";
+      });
+
+      productCards.forEach(card => {
+        const matches = filter === 'all' || card.dataset.category === filter;
+        card.style.display = matches ? '' : 'none';
+        if (matches) visible += 1;
+      });
+
+      productNotice.classList.toggle('hidden', visible > 0);
+      applyConfig(window.elementSdk ? window.elementSdk.config : defaultConfig);
+      lucide.createIcons();
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => setFilter(btn.dataset.filter));
+    });
+
+    const cartToast = document.getElementById('cartToast');
+    let toastTimer;
+
+    function showToast(message) {
+      cartToast.textContent = message;
+      cartToast.classList.remove('opacity-0', 'translate-y-4');
+      cartToast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        cartToast.classList.add('opacity-0', 'translate-y-4');
+        cartToast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2200);
+    }
+
+    document.querySelectorAll('.cart-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        showToast('Bidhaa imeongezwa kwenye cart.');
+      });
+    });
+
+    document.querySelectorAll('.order-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const contactSection = document.getElementById('contact');
+        contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        showToast('Tafadhali jaza fomu ya oda hapa chini.');
+      });
+    });
+
+    const contactForm = document.getElementById('contactForm');
+    const formMessage = document.getElementById('formMessage');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formMessage.className = 'rounded-2xl border border-[#d9c3a8] bg-[#fff8ef] px-4 py-3 text-sm font-medium text-[#7a583d]';
+      formMessage.textContent = 'Asante! Ujumbe wako umepokelewa. Timu ya Rosa Furniture TZ itawasiliana nawe hivi karibuni.';
+      formMessage.classList.remove('hidden');
+      contactForm.reset();
+    });
+
+    applyConfig(window.elementSdk ? window.elementSdk.config : defaultConfig);
+    setFilter('all');
+    lucide.createIcons();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9e0e3797a0f24f96',t:'MTc3NDI3NzA5OC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
